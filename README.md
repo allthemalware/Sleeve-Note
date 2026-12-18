@@ -380,3 +380,9 @@ Before changing anything, read `ARCHITECTURE.md`.
 ```
 python3 tests.py        # 190 tests, OK
 ```
+
+## License
+
+Sleeve-Note is free software under the GNU General Public License v3.0. See
+`LICENSE` for the full text. The recorded API answers in `fixtures/` come from
+MusicBrainz and Discogs and stay under those services' own terms.
